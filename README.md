@@ -13,11 +13,11 @@
 ---
 
 ## Education  
-1. **Universitas Brawijaya (UB)**  
-   - Bachelor of Computational Physics  
-   
-2. **MAN 2 Mataram**  
 
+**Universitas Brawijaya (UB)**  
+   - Bachelor of Computational Physics
+   - Masters of Material Computational Physics
+   
 ---
 
 ## Certifications  
