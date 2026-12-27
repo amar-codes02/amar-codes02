@@ -27,11 +27,10 @@ Computational Materials Scientist and Data Scientist experienced in atomistic si
 
 | Repository | Focus & Highlights | Tech Stack |
 | :--- | :--- | :--- |
-| 🧪 **[CGCNN-MULTI-PROPERTY](https://github.com/amar-codes02/CGCNN-MULTI-PROPERTY)** | Multi-property **CGCNN** screening & static **GPAW PBE DFT** benchmarking across 1,229 catalyst crystals and 5 3D Graphene TPMS frameworks ($E_f, E_g, K, G, E_{\mathrm{ads}}$) for **Li-S battery cathode hosts** | `PyTorch`, `Pymatgen`, `ASE`, `GPAW`, `Py3Dmol` |
+| 🧪 **[cgcnn-dft-lis-cathode-tpms](https://github.com/amar-codes02/cgcnn-dft-lis-cathode-tpms)** | Multi-property **CGCNN** screening & static **GPAW PBE DFT** benchmarking across 1,229 catalyst crystals and 5 3D Graphene TPMS frameworks ($E_f, E_g, K, G, E_{\mathrm{ads}}$) for **Li-S battery cathode hosts** | `PyTorch`, `Pymatgen`, `ASE`, `GPAW`, `Py3Dmol` |
 | 🧠 **[brain-mri-3d-visualization](https://github.com/amar-codes02/brain-mri-3d-visualization)** | 3D brain MRI volumetric slicing, STL surface mesh rendering, and Streamlit visualization suite | `Python`, `Plotly`, `STL`, `Streamlit` |
 | ⚖️ **[obesity-risk-ml-analysis](https://github.com/amar-codes02/obesity-risk-ml-analysis)** | Supervised ML classification & exploratory analysis of demographic and physical obesity risk indicators | `Scikit-learn`, `Pandas`, `Streamlit` |
 | 💊 **[diabetes-drug-classification-knn](https://github.com/amar-codes02/diabetes-drug-classification-knn)** | Clinical medication classification using K-Nearest Neighbors (KNN) and Streamlit decision support | `Scikit-learn`, `KNN`, `Streamlit` |
-| 🔬 **[PyQSTEM](https://github.com/amar-codes02/PyQSTEM)** *(fork)* | Python/ASE interface for QSTEM multislice electron microscopy (STEM/TEM/CBED) simulations | `Python`, `C++`, `ASE` |
 
 ---
 
