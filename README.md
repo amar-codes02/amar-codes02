@@ -1,6 +1,6 @@
 # Hi there, I'm Muhammad Amarus Salam 👋 🔬📊
 
-Data Scientist & Computational Materials Physicist based in Malang, Indonesia. Passionate about applying machine learning, deep learning (ANN, GNN/CGCNN, LSTM), and data analytics to solve real-world industry problems and materials science challenges.
+**Computational Materials Physicist & Data Scientist** based in Malang, Indonesia. Focused on Graph Neural Networks (**CGCNN**), **Density Functional Theory (GPAW/ASE)**, and applied machine learning for energy storage materials and data-driven modeling.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Amarus%20Salam-blue?logo=linkedin)](https://linkedin.com/in/muhammadamarussalam/)
 [![Email](https://img.shields.io/badge/Email-salamamar02%40gmail.com-red?logo=gmail)](mailto:salamamar02@gmail.com)
@@ -8,9 +8,9 @@ Data Scientist & Computational Materials Physicist based in Malang, Indonesia. P
 
 ---
 
-### 👨‍💻 Professional Summary
+### 👨‍💻 About Me
 
-Data Scientist with hands-on experience in data analysis, machine learning model development, and data visualization gained through virtual internships and applied academic research. Proficient in **Python** and **SQL**, with strong command of **Pandas, NumPy, Scikit-learn, PyTorch** for predictive modeling and data preprocessing, alongside **Power BI** and **Streamlit** for building interactive dashboards.
+Computational Materials Scientist and Data Scientist experienced in atomistic simulation, crystal graph deep learning, and end-to-end ML pipelines. Proficient in **Python** and **SQL**, with hands-on work across **PyTorch, Scikit-learn, Pymatgen, ASE, GPAW, Pandas, NumPy**, as well as **Streamlit** and **Power BI** for interactive analytics.
 
 ---
 
@@ -23,46 +23,36 @@ Data Scientist with hands-on experience in data analysis, machine learning model
 
 ---
 
-### 💼 Professional Experience
+### 🚀 Featured Repositories
+
+| Repository | Focus & Highlights | Tech Stack |
+| :--- | :--- | :--- |
+| 🧪 **[CGCNN-MULTI-PROPERTY](https://github.com/amar-codes02/CGCNN-MULTI-PROPERTY)** | Multi-property **CGCNN** screening & static **GPAW PBE DFT** benchmarking across 1,229 catalyst crystals and 5 3D Graphene TPMS frameworks ($E_f, E_g, K, G, E_{\mathrm{ads}}$) for **Li-S battery cathode hosts** | `PyTorch`, `Pymatgen`, `ASE`, `GPAW`, `Py3Dmol` |
+| 🧠 **[brain-mri-3d-visualization](https://github.com/amar-codes02/brain-mri-3d-visualization)** | 3D brain MRI volumetric slicing, STL surface mesh rendering, and Streamlit visualization suite | `Python`, `Plotly`, `STL`, `Streamlit` |
+| ⚖️ **[obesity-risk-ml-analysis](https://github.com/amar-codes02/obesity-risk-ml-analysis)** | Supervised ML classification & exploratory analysis of demographic and physical obesity risk indicators | `Scikit-learn`, `Pandas`, `Streamlit` |
+| 💊 **[diabetes-drug-classification-knn](https://github.com/amar-codes02/diabetes-drug-classification-knn)** | Clinical medication classification using K-Nearest Neighbors (KNN) and Streamlit decision support | `Scikit-learn`, `KNN`, `Streamlit` |
+| 🔬 **[PyQSTEM](https://github.com/amar-codes02/PyQSTEM)** *(fork)* | Python/ASE interface for QSTEM multislice electron microscopy (STEM/TEM/CBED) simulations | `Python`, `C++`, `ASE` |
+
+---
+
+### 💼 Experience
 
 #### 🔬 Research Assistant *(Jul 2023 – Jul 2024)*
 **Brawijaya University (Computational Physics Lab) — Malang, Indonesia**
-- Developed a hybrid PID and Artificial Neural Network (ANN) controller to improve temperature regulation accuracy in a PCR (Polymerase Chain Reaction) system.
-- Designed and trained the ANN model to optimize PID parameters, enhancing thermal stability and control response speed.
-- Validated system performance against conventional PID controllers via simulation models.
+- Developed a hybrid PID and Artificial Neural Network (ANN) controller to improve temperature regulation accuracy in a PCR system.
+- Trained ANN models to tune PID parameters for faster thermal response and stability against conventional PID baselines.
 
 #### ✈️ Junior Data Scientist (Virtual Internship) *(Dec 2024 – Jan 2025)*
 **British Airways — London, UK**
-- Conducted sentiment analysis on customer reviews to surface key drivers of passenger satisfaction.
-- Applied Natural Language Processing (NLP) and machine learning models to classify customer sentiment.
-- Visualized data using Pandas, Matplotlib, and Seaborn to deliver actionable customer experience insights.
+- Performed NLP sentiment analysis and customer experience modeling on passenger reviews using Python, Pandas, and Seaborn.
 
 #### 📊 Junior Data Scientist (Virtual Internship) *(Dec 2024 – Jan 2025)*
 **BCG X (Boston Consulting Group) — Boston, USA**
-- Performed customer churn analysis for a client simulation (XYZ Analytics) using Pandas and NumPy.
-- Engineered and optimized a **Random Forest** classification model, achieving **85% accuracy** in predicting customer churn.
-- Delivered an executive summary with strategic data-driven recommendations for the Associate Director.
+- Built and tuned a Random Forest customer churn prediction model (achieving **85% accuracy**) and synthesized strategic recommendations.
 
 ---
 
-### 🚀 Featured Projects
-
-- 📈 **[Bitcoin Price Prediction Using LSTM](https://github.com/amar-codes02)** *(Feb – Mar 2025)*  
-  Built a Long Short-Term Memory (LSTM) deep learning model for time-series forecasting of Bitcoin price movements.
-- ⚖️ **[Analysis of Obesity Factors Using Machine Learning](https://github.com/amar-codes02/Analysis-of-Obesity-Factors-Using-a-Machine-Learning-Approach.ipynb)** *(Dec 2024 – Jan 2025)*  
-  Evaluated lifestyle and demographic factors predicting obesity risk using machine learning classifiers.
-- 💊 **[Analysis of Drug Types for Diabetes Management](https://github.com/amar-codes02/Analysis-of-Drug-Types-for-Diabetes-Management-Using-a-Machine-Learning-Approach)** *(Nov – Dec 2024)*  
-  Developed a K-Nearest Neighbors (KNN) model to recommend diabetes drug treatments based on patient health profiles.
-- 🧪 **[AMARUS: CGCNN Multi-Property Screening Pipeline](https://github.com/amar-codes02/CGCNN-MULTI-PROPERTY)**  
-  Accelerated multi-property prediction (Band Gap, Formation Energy, Bulk/Shear Modulus, Adsorption Energy) for Li-S battery cathode hosts via PyTorch CGCNN and Streamlit 3D visualization.
-- 🏆 **Conqueror Project — Pattern Recognition & ANN** *(Oct – Nov 2024)*  
-  Compared Classification, Clustering, and ANN models to optimize pattern recognition performance.
-- 🛍️ **Alchemist Project — eCommerce Sales Dashboard** *(Aug – Sep 2024)*  
-  Built an interactive dashboard to track revenue, orders, and customer trends.
-
----
-
-### 📜 Certifications & Job Simulations
+### 📜 Certifications & Simulations
 
 - **AI Powered Data Science** — *Digital Skola (Dec 2024)*
 - **BCG Data Science Job Simulation** — *Forage (Jan 2025)*
@@ -70,12 +60,11 @@ Data Scientist with hands-on experience in data analysis, machine learning model
 
 ---
 
-### 🛠️ Technical Skills
+### 🛠️ Technical Stack
 
-- **Programming & Querying**: Python (Pandas, NumPy, Scikit-learn, PyTorch), SQL
-- **Data Visualization & Web Apps**: Power BI, Streamlit, Matplotlib, Seaborn, Plotly
-- **Machine Learning & Deep Learning**: Predictive Modeling, Classification, Clustering, ANN, GNN/CGCNN, LSTM, NLP
-- **Scientific Computing & Tools**: Git, Jupyter Notebook, ASE, GPAW, Pymatgen, Py3Dmol
+- **Scientific Computing & Atomistic ML**: PyTorch, CGCNN, Pymatgen, ASE, GPAW, Py3Dmol
+- **Data Science & ML**: Python, SQL, Pandas, NumPy, Scikit-learn, Classification, Regression, NLP, Time-Series (LSTM)
+- **Visualization & Tools**: Matplotlib, Seaborn, Plotly, Streamlit, Power BI, Git, Jupyter Notebook
 
 ---
 
@@ -88,7 +77,7 @@ Data Scientist with hands-on experience in data analysis, machine learning model
 
 ---
 
-### 🌐 Let's Connect!
+### 🌐 Connect
 
 - 💼 **LinkedIn**: [linkedin.com/in/muhammadamarussalam](https://linkedin.com/in/muhammadamarussalam/)
 - 📧 **Email**: [salamamar02@gmail.com](mailto:salamamar02@gmail.com)
