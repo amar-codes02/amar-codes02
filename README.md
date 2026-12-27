@@ -1,6 +1,6 @@
 # Hi there, I'm Muhammad Amarus Salam 👋 🔬📊
 
-**Computational Materials Physicist & Data Scientist** based in Malang, Indonesia. Focused on Graph Neural Networks (**CGCNN**), **Density Functional Theory (GPAW/ASE)**, and applied machine learning for energy storage materials and data-driven modeling.
+**Data Scientist & Computational Scientist** based in Malang, Indonesia. Passionate about machine learning, data analytics, predictive modeling, and scientific computing to turn complex data into actionable insights.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Amarus%20Salam-blue?logo=linkedin)](https://linkedin.com/in/muhammadamarussalam/)
 [![Email](https://img.shields.io/badge/Email-salamamar02%40gmail.com-red?logo=gmail)](mailto:salamamar02@gmail.com)
@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-Computational Materials Scientist and Data Scientist experienced in atomistic simulation, crystal graph deep learning, and end-to-end ML pipelines. Proficient in **Python** and **SQL**, with hands-on work across **PyTorch, Scikit-learn, Pymatgen, ASE, GPAW, Pandas, NumPy**, as well as **Streamlit** and **Power BI** for interactive analytics.
+Data Scientist and Computational Scientist with hands-on experience in data analysis, predictive modeling, deep learning, and end-to-end machine learning workflows across both industry and academic research. Proficient in **Python** and **SQL**, using **Pandas, NumPy, Scikit-learn, and PyTorch** for modeling alongside **Streamlit** and **Power BI** for interactive dashboards and clear data storytelling.
 
 ---
 
@@ -36,18 +36,23 @@ Computational Materials Scientist and Data Scientist experienced in atomistic si
 
 ### 💼 Experience
 
-#### 🔬 Research Assistant *(Jul 2023 – Jul 2024)*
-**Brawijaya University (Computational Physics Lab) — Malang, Indonesia**
-- Developed a hybrid PID and Artificial Neural Network (ANN) controller to improve temperature regulation accuracy in a PCR system.
-- Trained ANN models to tune PID parameters for faster thermal response and stability against conventional PID baselines.
+#### 🔋 Research Assistant *(Present)*
+**Universitas Brawijaya (Computational Simulation Lab) — Malang, Indonesia**
+- Conducting computational screening of candidate host materials for **Lithium-Sulfur (Li-S) battery cathodes** to evaluate stability, electronic conductivity, mechanical properties, and polysulfide adsorption.
+- Applying machine learning (**CGCNN**) and atomistic simulation workflows to accelerate multi-property candidate discovery.
+
+#### 📊 Junior Data Scientist (Virtual Internship) *(Dec 2024 – Jan 2025)*
+**BCG X (Boston Consulting Group) — Boston, USA**
+- Built and tuned a Random Forest customer churn prediction model (achieving **85% accuracy**) and synthesized strategic recommendations.
 
 #### ✈️ Junior Data Scientist (Virtual Internship) *(Dec 2024 – Jan 2025)*
 **British Airways — London, UK**
 - Performed NLP sentiment analysis and customer experience modeling on passenger reviews using Python, Pandas, and Seaborn.
 
-#### 📊 Junior Data Scientist (Virtual Internship) *(Dec 2024 – Jan 2025)*
-**BCG X (Boston Consulting Group) — Boston, USA**
-- Built and tuned a Random Forest customer churn prediction model (achieving **85% accuracy**) and synthesized strategic recommendations.
+#### 🔬 Research Assistant *(Jul 2023 – Jul 2024)*
+**Universitas Brawijaya (Computational Physics Lab) — Malang, Indonesia**
+- Developed a hybrid PID and Artificial Neural Network (ANN) controller to improve temperature regulation accuracy in a PCR system.
+- Trained ANN models to tune PID parameters for faster thermal response and stability against conventional PID baselines.
 
 ---
 
