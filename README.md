@@ -70,8 +70,8 @@ Computational Materials Scientist and Data Scientist experienced in atomistic si
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amar-codes02&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Amar's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amar-codes02&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="./assets/github-stats.svg" alt="Muhammad Amarus Salam's GitHub Stats" width="48%" />
+  <img src="./assets/top-langs.svg" alt="Most Used Languages" width="48%" />
 </p>
 
 ---
